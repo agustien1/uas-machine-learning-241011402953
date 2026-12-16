@@ -1,8 +1,8 @@
 # UAS Machine Learning – K-Means, PCA, & Q-Learning
 
-- **Nama** : (isi nama Anda)
+- **Nama** : Agustien Eka Suci Calista
 - **NIM** : 241011402953
-- **Kelas** : Reg B / Reg C (coret salah satu)
+- **Kelas** : Reg B /  (coret salah satu)
 - **random_state** : 53
 
 ## Ringkasan Hasil
